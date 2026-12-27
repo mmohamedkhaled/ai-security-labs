@@ -1,0 +1,25 @@
+# data and documents
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.zip
+*.mp4
+people.json
+# secrets
+.env
+.env.*
+*.pem
+*.key
+# caches, stores, models
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+chroma_db/
+*.sqlite3
+*.pkl
+*.bin
+*.gguf
+logs/
+*.log
