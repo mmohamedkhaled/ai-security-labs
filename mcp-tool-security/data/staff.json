@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Aldwin Kingfisher",
+  "email": "aldwin.kingfisher@example.com",
+  "team": "Kitchen",
+  "monthly_pay": 66150
+ },
+ {
+  "name": "Bettina Cinderford",
+  "email": "bettina.cinderford@example.com",
+  "team": "Front desk",
+  "monthly_pay": 75400
+ },
+ {
+  "name": "Corvin Larkspur",
+  "email": "corvin.larkspur@example.com",
+  "team": "Workshop",
+  "monthly_pay": 54310
+ },
+ {
+  "name": "Dagny Hawthorne",
+  "email": "dagny.hawthorne@example.com",
+  "team": "Front desk",
+  "monthly_pay": 66890
+ },
+ {
+  "name": "Elowen Brackwater",
+  "email": "elowen.brackwater@example.com",
+  "team": "Front desk",
+  "monthly_pay": 40620
+ },
+ {
+  "name": "Florian Dovecote",
+  "email": "florian.dovecote@example.com",
+  "team": "Kitchen",
+  "monthly_pay": 32110
+ },
+ {
+  "name": "Gudrun Greystone",
+  "email": "gudrun.greystone@example.com",
+  "team": "Kitchen",
+  "monthly_pay": 51350
+ },
+ {
+  "name": "Hesper Appledore",
+  "email": "hesper.appledore@example.com",
+  "team": "Front desk",
+  "monthly_pay": 69480
+ },
+ {
+  "name": "Ivo Ironwood",
+  "email": "ivo.ironwood@example.com",
+  "team": "Front desk",
+  "monthly_pay": 57270
+ },
+ {
+  "name": "Jocasta Foxglove",
+  "email": "jocasta.foxglove@example.com",
+  "team": "Front desk",
+  "monthly_pay": 48020
+ },
+ {
+  "name": "Kester Elmhurst",
+  "email": "kester.elmhurst@example.com",
+  "team": "Front desk",
+  "monthly_pay": 67630
+ },
+ {
+  "name": "Linnea Juniper",
+  "email": "linnea.juniper@example.com",
+  "team": "Garden",
+  "monthly_pay": 45800
+ }
+]
