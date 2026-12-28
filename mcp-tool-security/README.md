@@ -4,10 +4,11 @@ An assistant uses tools from an MCP server, a separate program that describes it
 
 ```mermaid
 flowchart LR
-    S[MCP server] -->|tool description| C{Metadata checks}
+    S[MCP server] -->|tool definition| C{Metadata checks}
     C -->|refused| X[Request stops]
     C -->|accepted| M[Model]
     M -->|write_report| S
+    S -->|tool result, skips these checks| M
     M -.->|only if offered| T[staff_record tool]
     M --> A[Answer]
 ```

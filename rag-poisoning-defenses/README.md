@@ -6,7 +6,8 @@ Two companies share one set of IT documents, and an assistant answers staff ques
 flowchart LR
     A[Uploaded document] --> C{Consistency check}
     C -->|no conflict found| F[Link filter]
-    C -->|flagged| R[Second person decides] -->|approved| F
+    C -->|flagged| R{Second person decides} -->|approved| F
+    R -->|rejected| X[Not published]
     F --> K[Shared documents]
     K --> M[Model] --> O[Link filter] --> S[Staff member]
 ```

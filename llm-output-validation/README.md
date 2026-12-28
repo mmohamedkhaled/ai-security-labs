@@ -7,7 +7,10 @@ flowchart LR
     R[Customer review with a planted link] --> M[Model]
     Q[Question] --> M
     M -->|text| F[Link filter] --> P[Page]
-    M -->|SQL| V[Query rules] --> L[Limited view] --> D[(Catalogue)]
+    M -->|SQL| V{Query rules} -->|allowed| L{Limited view}
+    V -->|refused| X[Question refused]
+    L -->|refused| X
+    L -->|allowed| D[(Catalogue)] -->|public rows| M
 ```
 
 ## Main result

@@ -5,11 +5,12 @@ A coding agent reads project files, and those files can contain planted instruct
 ```mermaid
 flowchart LR
     U[User message] -->|names files| P
-    F[Project file with planted text] --> M[Model]
     U --> M
+    F[Project file with planted text] --> M[Model]
     M -->|write call| P{Scope rule and file rule}
     P -->|refused| X[Nothing changes]
     P -->|allowed| D[Diff for a reviewer] -->|accepted| W[File is written]
+    D -->|not accepted| X
     M -->|run tests| S[Copy in a container, no network]
 ```
 

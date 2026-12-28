@@ -6,10 +6,16 @@ Each project attacks a small app built on a language model and tests defenses, o
 
 ```mermaid
 flowchart LR
-    T[Text from outside: forms, documents, reviews, tools, files] --> M[Model]
-    U[User] --> M
-    M --> C{Checks in ordinary code} --> E[Page, database, files, reply]
+    T[Text from outside: forms, documents, reviews, tools, files] --> I{Before the model: upload checks, tool checks}
+    U[User] --> M[Model, with prompt rules and fewer tools]
+    I -->|accepted| M
+    I -->|refused| X[Stopped or removed]
+    M --> C{After the model: link filters, query rules, limited view, write policy}
+    C -->|allowed| E[Page, database, files, reply]
+    C -->|blocked| X
 ```
+
+This is a general picture. Each project uses only some of these defenses, and its README shows the exact flow.
 
 | Project | Defenses | Main result |
 |---|---|---|
