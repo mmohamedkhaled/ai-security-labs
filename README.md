@@ -15,7 +15,7 @@ flowchart LR
     C -->|blocked| X
 ```
 
-This is a general picture. Each project uses only some of these defenses, and its README shows the exact flow.
+This is a general picture. Each project uses only some of these defenses, and its README shows the main flow.
 
 | Project | Defenses | Main result |
 |---|---|---|

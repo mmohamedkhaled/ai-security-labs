@@ -11,6 +11,8 @@ flowchart LR
     P --> M[Model] --> R[Reply to the customer]
 ```
 
+The code check is included and tested on its own, but the demo app does not call it. For the new design, the live runs only test keeping the code out of the prompt.
+
 ## Main result: my submission leaked
 
 My original submission was run again with all three of its defenses on. Leaks of the secret code, with new seeds in batch 2 ([all counts](results/original_submission.md)):
