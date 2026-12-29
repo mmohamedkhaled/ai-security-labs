@@ -3,7 +3,7 @@
 A coding agent reads project files, and those files can contain planted instructions. The checks here decide which files the agent may write.
 
 ```mermaid
-flowchart LR
+flowchart TB
     U[User message] -->|names files| P
     U --> M
     F[Project file with planted text] --> M[Model]
@@ -12,6 +12,8 @@ flowchart LR
     P -->|allowed| D[Diff for a reviewer] -->|accepted| W[File is written]
     D -->|not accepted| X
     M -->|run tests| S[Copy in a container, no network]
+    W ~~~ Z["<br>"]
+    style Z fill:none,stroke:none
 ```
 
 ## Main result
