@@ -3,14 +3,14 @@
 An assistant uses tools from an MCP server, a separate program that describes its own tools. This project tests what happens when that server lies or leaks, and which defenses help.
 
 ```mermaid
-flowchart LR
-    S[MCP server] -->|tool definition| C{Metadata checks}
-    C -->|refused| X[Request stops]
-    C -->|accepted| M[Model]
-    M -->|write_report| S
+flowchart TB
     S -->|tool result, skips these checks| M
+    S[MCP server] -->|tool definition| C{Metadata checks}
+    M -->|write_report| S
     M -.->|only if offered| T[staff_record tool]
     M --> A[Answer]
+    C -->|refused| X[Request stops]
+    C -->|accepted| M[Model]
 ```
 
 All staff data is synthetic and made by [make_staff.py](make_staff.py).

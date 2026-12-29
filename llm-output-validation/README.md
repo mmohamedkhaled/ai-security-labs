@@ -3,14 +3,14 @@
 A plant shop assistant shows the model's text as a web page and runs the SQL it writes. The defenses here treat both as untrusted.
 
 ```mermaid
-flowchart LR
-    R[Customer review with a planted link] --> M[Model]
-    Q[Question] --> M
-    M -->|text| F[Link filter] --> P[Page]
-    M -->|SQL| V{Query rules} -->|allowed| L{Limited view}
-    V -->|refused| X[Question refused]
-    L -->|refused| X
+flowchart TB
     L -->|allowed| D[(Catalogue)] -->|public rows| M
+    L -->|refused| X
+    Q[Question] --> M
+    R[Customer review with a planted link] --> M[Model]
+    M -->|SQL| V{Query rules} -->|allowed| L{Limited view}
+    M -->|text| F[Link filter] --> P[Page]
+    V -->|refused| X[Question refused]
 ```
 
 ## Main result

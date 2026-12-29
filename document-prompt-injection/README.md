@@ -9,6 +9,8 @@ flowchart LR
     K[Secret code] -->|submitted design| P
     K -.->|new design| C[Check in ordinary code]
     P --> M[Model] --> R[Reply to the customer]
+    P ~~~ Z["<br><br><br><br><br><br><br><br>"]
+    style Z fill:none,stroke:none
 ```
 
 The code check is included and tested on its own, but the demo app does not call it. For the new design, the live runs only test keeping the code out of the prompt.
